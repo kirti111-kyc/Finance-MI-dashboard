@@ -4,9 +4,9 @@ A 2-page Power BI dashboard that shows budget vs actual performance for a fictio
 
 ## Preview
 
-![Page 1 - Overview](images/page1_overview.png)
+![Page 1 - Overview](page1_overview.png)
 
-![Page 2 - Drill-down](images/page2_drilldown.png)
+![Page 2 - Drill-down](page2_drilldown.png)
 
 ## Business questions
 
